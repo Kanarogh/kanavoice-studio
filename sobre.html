@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KanaVoice Studio · estúdio de locução com IA</title>
+  <meta name="description" content="KanaVoice Studio: escreva o roteiro em blocos, escolha uma voz e exporte a locução pronta, gerada pelo Gemini do Google.">
+  <link rel="icon" type="image/png" href="favicon.png">
+  <style>
+    :root { color-scheme: light dark; }
+    body { font: 16px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+    header { display: flex; align-items: center; gap: 16px; }
+    header img { width: 72px; height: 72px; border-radius: 16px; }
+    h1 { font-size: 2rem; margin: 0; }
+    .sub { margin: 0; opacity: 0.75; }
+    h2 { font-size: 1.2rem; margin-top: 2rem; }
+    .botao { display: inline-block; margin-top: 24px; padding: 12px 24px; border-radius: 10px; background: #5b6cff; color: #fff; text-decoration: none; font-weight: 600; }
+    a { color: #6c8cff; }
+    footer { margin-top: 48px; opacity: 0.8; }
+  </style>
+</head>
+<body>
+  <header>
+    <img src="icons/Icon-192.png" alt="Ícone do KanaVoice Studio">
+    <div>
+      <h1>KanaVoice Studio</h1>
+      <p class="sub">Estúdio de locução com vozes geradas por IA</p>
+    </div>
+  </header>
+
+  <p>O KanaVoice Studio serve para criar narrações e locuções. Você escreve o roteiro em blocos, escolhe a voz de cada trecho e o app gera o áudio com o Gemini, do Google. No fim, você exporta a locução pronta para usar em vídeos, podcasts, aulas ou anúncios.</p>
+
+  <a class="botao" href="./">Abrir o KanaVoice Studio</a>
+
+  <h2>O que dá para fazer</h2>
+  <ul>
+    <li>Escrever roteiros em blocos, com vários roteiros no mesmo projeto.</li>
+    <li>Escolher entre 60 perfis de voz prontos, criar uma voz a partir de uma descrição ou clonar a própria voz.</li>
+    <li>Gerar, ouvir e comparar versões de cada bloco, e escolher a melhor.</li>
+    <li>Exportar em WAV, MP3, FLAC ou OGG, com volume igual, trilha de fundo e legendas <code>.srt</code>/<code>.vtt</code>.</li>
+    <li>Usar em português, inglês ou espanhol.</li>
+  </ul>
+
+  <h2>Como funciona</h2>
+  <p>No navegador, você entra com sua conta Google ou com e-mail e senha. O login serve só para guardar seus projetos e áudios na sua conta e abrir tudo em qualquer navegador. A voz é gerada com a sua própria key da API do Gemini, criada no Google AI Studio.</p>
+  <p>Também existe um programa para Windows e macOS, que funciona sem conta. Ele está disponível no <a href="https://github.com/Kanarogh/kanavoice-studio/releases/latest">GitHub</a>.</p>
+
+  <footer>
+    <a href="privacidade.html">Política de Privacidade</a> · <a href="termos.html">Termos de Serviço</a> · <a href="https://github.com/Kanarogh/kanavoice-studio/releases/latest">Baixar para Windows e macOS</a>
+  </footer>
+</body>
+</html>

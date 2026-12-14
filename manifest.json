@@ -1,0 +1,35 @@
+{
+    "name": "KanaVoice Studio",
+    "short_name": "KanaVoice",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#181E2E",
+    "theme_color": "#181E2E",
+    "description": "Roteiros em locução com a voz do Gemini.",
+    "orientation": "any",
+    "prefer_related_applications": false,
+    "icons": [
+        {
+            "src": "icons/Icon-192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        },
+        {
+            "src": "icons/Icon-maskable-192.png",
+            "sizes": "192x192",
+            "type": "image/png",
+            "purpose": "maskable"
+        },
+        {
+            "src": "icons/Icon-maskable-512.png",
+            "sizes": "512x512",
+            "type": "image/png",
+            "purpose": "maskable"
+        }
+    ]
+}

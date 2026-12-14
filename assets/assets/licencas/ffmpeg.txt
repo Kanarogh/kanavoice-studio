@@ -1,0 +1,12 @@
+O KanaVoice Studio usa o FFmpeg (https://ffmpeg.org) para converter formatos,
+mudar a velocidade, igualar o volume e misturar a trilha de fundo.
+
+O FFmpeg é distribuído como um programa separado (ffmpeg.exe / ffmpeg), sem
+modificações, numa versão licenciada sob a GNU Lesser General Public License
+(LGPL) versão 2.1 ou posterior. O KanaVoice Studio apenas chama esse programa;
+você pode trocá-lo por outra versão do FFmpeg na mesma pasta.
+
+O código-fonte do FFmpeg está em https://ffmpeg.org/download.html e o texto da
+licença em https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html.
+
+FFmpeg é uma marca de Fabrice Bellard, criador do projeto FFmpeg.
