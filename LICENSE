@@ -1,0 +1,20 @@
+Copyright (c) 2026 Kanarogh. Todos os direitos reservados.
+All rights reserved.
+
+O KanaVoice Studio (programa para Windows e macOS, versão web e todos os
+arquivos deste repositório) é software proprietário.
+
+É permitido baixar, instalar e usar o programa e o site para uso pessoal ou
+profissional, conforme os Termos de Serviço:
+https://kanarogh.github.io/kanavoice-studio/termos.html
+
+Não é permitido, sem autorização por escrito do autor:
+- copiar, modificar, adaptar ou criar obras derivadas;
+- descompilar, fazer engenharia reversa ou extrair o código;
+- redistribuir, sublicenciar, vender ou hospedar cópias.
+
+O programa é fornecido "como está", sem garantia de qualquer tipo. O autor
+não se responsabiliza por danos decorrentes do uso.
+
+Componentes de terceiros (por exemplo, o ffmpeg, sob LGPL) continuam sob as
+suas próprias licenças.
